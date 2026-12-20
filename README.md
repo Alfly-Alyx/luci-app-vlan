@@ -5,7 +5,7 @@
 ## Français
 
 Page LuCI pour **créer, modifier et supprimer des réseaux séparés (VLAN)** sans
-jargon : **Réseau → Réseaux séparés (VLAN)**. Pour OpenWrt 25.12 (`apk`).
+jargon : **Réseau → VLAN**. Pour OpenWrt 25.12 (`apk`).
 
 Exemple : un réseau « Invités » avec Internet, mais qui ne voit pas les
 appareils du réseau principal.
@@ -28,7 +28,7 @@ appareils du réseau principal.
 **Installation :**
 
 ```sh
-apk add --allow-untrusted /tmp/luci-app-vlan-1.0.0-r1.apk
+apk add --allow-untrusted /tmp/luci-app-vlan-1.0.1-r1.apk
 ```
 
 **Installation avec mises à jour dans LuCI** (Système > Logiciels) :
@@ -54,7 +54,7 @@ partagées vers un switch VLAN ne sont pas encore essayées.
 ## English
 
 LuCI page to **create, modify and delete separate networks (VLANs)** in plain
-words: **Network → Separate networks (VLAN)**. For OpenWrt 25.12 (`apk`). The
+words: **Network → VLAN**. For OpenWrt 25.12 (`apk`). The
 page follows the LuCI language (English, French).
 
 Example: a "Guests" network with Internet access that cannot see the devices of
@@ -75,7 +75,7 @@ the main network.
   previous settings by itself.
 - Deleting a network gives its sockets back to the main network.
 
-**Install:** `apk add --allow-untrusted /tmp/luci-app-vlan-1.0.0-r1.apk`
+**Install:** `apk add --allow-untrusted /tmp/luci-app-vlan-1.0.1-r1.apk`
 
 **Install with updates shown in LuCI** (System > Software): run the block above
 under "Installation avec mises à jour dans LuCI".
@@ -90,7 +90,7 @@ sockets towards a VLAN switch have not been tried yet.
 
 ## Build
 
-`sh build-apk.sh 1.0.0-r1` (needs the host tools of an OpenWrt 25.12 SDK, path
+`sh build-apk.sh 1.0.1-r1` (needs the host tools of an OpenWrt 25.12 SDK, path
 in `SDK`).
 
 ## Licence

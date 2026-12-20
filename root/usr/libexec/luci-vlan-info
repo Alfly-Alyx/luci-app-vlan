@@ -1,0 +1,32 @@
+#!/bin/sh
+# State needed by the VLAN page, as JSON: main bridge, its ports, which port
+# leads to the main router, and the subnet of the main network.
+. /usr/share/libubox/jshn.sh
+. /lib/functions/network.sh
+network_flush_cache
+network_get_device DEV lan
+network_get_subnet NET lan
+network_get_gateway GW lan
+DEV=${DEV%%.*}
+UP=
+if [ -n "$GW" ] && [ -d "/sys/class/net/$DEV/brif" ]; then
+  ping -c1 -W1 "$GW" >/dev/null 2>&1
+  MAC=$(ip neigh show "$GW" dev "$DEV" | sed -n 's/.*lladdr \([0-9a-f:]*\).*/\1/p')
+  NO=$(hexdump -v -e '5/1 "%02x:" 1/1 "%02x " 1/1 "%d " 9/1 "" "\n"' \
+    "/sys/class/net/$DEV/brforward" | awk -v m="$MAC" '$1 == m { print $2; exit }')
+  for p in /sys/class/net/$DEV/brif/*; do
+    [ -n "$NO" ] && [ "$(($(cat "$p/port_no")))" = "$NO" ] && UP=${p##*/}
+  done
+fi
+json_init
+json_add_string bridge "$DEV"
+json_add_string subnet "$(ipcalc.sh "$NET" 2>/dev/null |
+  sed -n 's/^NETWORK=//p')/${NET#*/}"
+json_add_string uplink "$UP"
+json_add_object carrier
+for d in /sys/class/net/*; do
+  [ -e "$d/phydev" ] || [ -e "$d/dsa" ] || [ -e "$d/phys_port_name" ] || continue
+  json_add_int "${d##*/}" "$(cat "$d/carrier" 2>/dev/null || echo 0)"
+done
+json_close_object
+json_dump

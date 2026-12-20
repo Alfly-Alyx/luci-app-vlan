@@ -1,0 +1,173 @@
+msgid ""
+msgstr ""
+"Language: fr\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "(shared)"
+msgstr "(partagée)"
+
+msgid "2 to 4094. Use the same one on the other switch."
+msgstr "De 2 à 4094. Mets le même sur l'autre switch."
+
+msgid "2.4 GHz"
+msgstr "2,4 GHz"
+
+msgid "5 GHz"
+msgstr "5 GHz"
+
+msgid "6 GHz"
+msgstr "6 GHz"
+
+msgid "Access to the main network"
+msgstr "Accès au réseau principal"
+
+msgid "Access to the router settings"
+msgstr "Accès aux réglages du routeur"
+
+msgid "Add a separate network"
+msgstr "Ajouter un réseau séparé"
+
+msgid "Advanced settings"
+msgstr "Réglages avancés"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Choose at least one Wi-Fi band, and a Wi-Fi name of 32 characters at most."
+msgstr "Choisis au moins une bande Wi-Fi, et un nom de Wi-Fi de 32 caractères au plus."
+
+msgid "Choose at least one socket or a Wi-Fi name."
+msgstr "Choisis au moins une prise ou un nom de Wi-Fi."
+
+msgid "Create a network apart, for guests or cameras for example. Its devices do not see those of the main network."
+msgstr "Crée un réseau à part, par exemple pour des invités ou des caméras. Ses appareils ne voient pas ceux du réseau principal."
+
+msgid "Delete \"%s\"?"
+msgstr "Supprimer « %s » ?"
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "For example: Guests, Cameras."
+msgstr "Par exemple : Invités, Caméras."
+
+msgid "Give it a name."
+msgstr "Donne-lui un nom."
+
+msgid "Internet access"
+msgstr "Accès à Internet"
+
+msgid "Internet"
+msgstr "Internet"
+
+msgid "Its sockets go back to the main network, and its Wi-Fi disappears."
+msgstr "Ses prises reviennent sur le réseau principal, et son Wi-Fi disparaît."
+
+msgid "Leave empty for an open Wi-Fi."
+msgstr "Laisse vide pour un Wi-Fi ouvert."
+
+msgid "Leave empty for no Wi-Fi."
+msgstr "Laisse vide si tu ne veux pas de Wi-Fi."
+
+msgid "Leave unticked to keep it separate."
+msgstr "Laisse décoché pour qu'il reste séparé."
+
+msgid "Main network"
+msgstr "Réseau principal"
+
+msgid "Modify \"%s\""
+msgstr "Modifier « %s »"
+
+msgid "Modify"
+msgstr "Modifier"
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "New separate network"
+msgstr "Nouveau réseau séparé"
+
+msgid "No separate network yet."
+msgstr "Aucun réseau séparé pour l'instant."
+
+msgid "No"
+msgstr "Non"
+
+msgid "Number"
+msgstr "Numéro"
+
+msgid "Router address"
+msgstr "Adresse du routeur"
+
+msgid "Safety: if the router can no longer be reached after a change, it goes back to the previous settings by itself."
+msgstr "Sécurité : si le routeur ne répond plus après un changement, il revient tout seul aux réglages d'avant."
+
+msgid "Save"
+msgstr "Enregistrer"
+
+msgid "Separate networks (VLAN)"
+msgstr "Réseaux séparés (VLAN)"
+
+msgid "Sockets reserved for it"
+msgstr "Prises réservées à ce réseau"
+
+msgid "Sockets towards a switch that handles VLANs"
+msgstr "Prises vers un switch qui gère les VLAN"
+
+msgid "Sockets"
+msgstr "Prises"
+
+msgid "The Wi-Fi password needs 8 to 63 characters."
+msgstr "Le mot de passe Wi-Fi doit faire de 8 à 63 caractères."
+
+msgid "The address must look like 192.168.20.1."
+msgstr "L'adresse doit ressembler à 192.168.20.1."
+
+msgid "The number must be between 2 and 4094."
+msgstr "Le numéro doit être entre 2 et 4094."
+
+msgid "The socket stays on the main network and also carries this one (tagged)."
+msgstr "La prise reste sur le réseau principal et transporte aussi celui-ci (étiqueté)."
+
+msgid "This address is already used by another network."
+msgstr "Cette adresse est déjà utilisée par un autre réseau."
+
+msgid "This number is already used."
+msgstr "Ce numéro est déjà utilisé."
+
+msgid "This socket leads to the box: it must stay on the main network."
+msgstr "Cette prise mène à la box : elle doit rester sur le réseau principal."
+
+msgid "VLAN number"
+msgstr "Numéro de VLAN"
+
+msgid "Whatever is plugged in there joins this network and leaves the main one."
+msgstr "Ce qui y est branché passe sur ce réseau et quitte le principal."
+
+msgid "Wi-Fi bands"
+msgstr "Bandes Wi-Fi"
+
+msgid "Wi-Fi name"
+msgstr "Nom du Wi-Fi"
+
+msgid "Wi-Fi password"
+msgstr "Mot de passe Wi-Fi"
+
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "leads to the box"
+msgstr "mène à la box"
+
+msgid "shared with %s"
+msgstr "partagée avec %s"
+
+msgid "something is plugged in"
+msgstr "quelque chose y est branché"
+
+msgid "used by %s"
+msgstr "utilisée par %s"

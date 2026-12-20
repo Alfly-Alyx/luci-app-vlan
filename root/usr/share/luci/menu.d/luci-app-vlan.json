@@ -1,0 +1,7 @@
+{
+  "admin/network/vlan": {
+    "title": "Separate networks (VLAN)", "order": 35,
+    "action": { "type": "view", "path": "vlan/main" },
+    "depends": { "acl": [ "luci-app-vlan" ] }
+  }
+}

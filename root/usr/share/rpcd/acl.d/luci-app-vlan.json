@@ -1,0 +1,12 @@
+{
+  "luci-app-vlan": {
+    "description": "Separate networks (VLAN)",
+    "read": {
+      "file": { "/usr/libexec/luci-vlan-info": [ "exec" ] },
+      "uci": [ "network", "wireless", "dhcp", "firewall" ]
+    },
+    "write": {
+      "uci": [ "network", "wireless", "dhcp", "firewall" ]
+    }
+  }
+}

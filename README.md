@@ -28,7 +28,7 @@ appareils du réseau principal.
 **Installation :**
 
 ```sh
-apk add --allow-untrusted /tmp/luci-app-vlan-1.0.1-r1.apk
+apk add --allow-untrusted /tmp/luci-app-vlan-1.0.2-r1.apk
 ```
 
 **Installation avec mises à jour dans LuCI** (Système > Logiciels) :
@@ -75,7 +75,7 @@ the main network.
   previous settings by itself.
 - Deleting a network gives its sockets back to the main network.
 
-**Install:** `apk add --allow-untrusted /tmp/luci-app-vlan-1.0.1-r1.apk`
+**Install:** `apk add --allow-untrusted /tmp/luci-app-vlan-1.0.2-r1.apk`
 
 **Install with updates shown in LuCI** (System > Software): run the block above
 under "Installation avec mises à jour dans LuCI".
@@ -90,7 +90,7 @@ sockets towards a VLAN switch have not been tried yet.
 
 ## Build
 
-`sh build-apk.sh 1.0.1-r1` (needs the host tools of an OpenWrt 25.12 SDK, path
+`sh build-apk.sh 1.0.2-r1` (needs the host tools of an OpenWrt 25.12 SDK, path
 in `SDK`).
 
 ## Licence

@@ -106,8 +106,8 @@ msgstr "Sécurité : si le routeur ne répond plus après un changement, il revi
 msgid "Save"
 msgstr "Enregistrer"
 
-msgid "Separate networks (VLAN)"
-msgstr "Réseaux séparés (VLAN)"
+msgid "VLAN (separate networks)"
+msgstr "VLAN (réseaux séparés)"
 
 msgid "Sockets reserved for it"
 msgstr "Prises réservées à ce réseau"

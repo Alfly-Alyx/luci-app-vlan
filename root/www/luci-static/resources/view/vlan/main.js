@@ -268,7 +268,7 @@ return view.extend({
     });
     var head = [ _('Name'), _('Number'), _('Router address'), _('Sockets'), _('Wi-Fi'), _('Internet'), _('Main network'), '' ];
     return E('div', { 'class': 'cbi-map' }, [
-      E('h2', {}, _('Separate networks (VLAN)')),
+      E('h2', {}, _('VLAN (separate networks)')),
       E('p', {}, _('Create a network apart, for guests or cameras for example. Its devices do not see those of the main network.')),
       E('p', {}, _('Safety: if the router can no longer be reached after a change, it goes back to the previous settings by itself.')),
       E('div', { 'class': 'cbi-section' }, [
